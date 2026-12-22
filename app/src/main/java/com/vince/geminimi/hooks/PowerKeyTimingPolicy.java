@@ -1,8 +1,8 @@
 package com.vince.geminimi.hooks;
 
 final class PowerKeyTimingPolicy {
-    static final long GEMINI_AT_MS = 3_000L;
-    static final long POWER_MENU_AT_MS = 5_000L;
+    static final long GEMINI_AT_MS = 500L;
+    static final long POWER_MENU_AT_MS = 3_000L;
 
     private PowerKeyTimingPolicy() {}
 
