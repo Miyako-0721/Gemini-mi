@@ -27,7 +27,7 @@ public final class PowerKeyOverlayHook {
             "com.miui.server.input.util.ShortCutActionsUtils";
     private static final int SHOW_WITH_ASSIST = 1;
     private static final int SHOW_WITH_SCREENSHOT = 1 << 1;
-    private static final int SHOW_SOURCE_PUSH_TO_TALK = 1 << 4;
+    private static final int SHOW_SOURCE_PUSH_TO_TALK = 1 << 2;
     private static final int SHOW_POWER_ASSIST_WITH_SCREENSHOT =
             SHOW_WITH_ASSIST | SHOW_WITH_SCREENSHOT | SHOW_SOURCE_PUSH_TO_TALK;
     private static final Object SEQUENCE_LOCK = new Object();
@@ -294,7 +294,7 @@ public final class PowerKeyOverlayHook {
 
     private static android.os.Bundle assistArgs() {
         android.os.Bundle args = new android.os.Bundle();
-        args.putInt("invocation_type", 7);              // power-long-press
+        args.putInt("invocation_type", 1);              // power-long-press
         args.putString("invocation_source", "POWER_LONG_PRESS");
         args.putBoolean("request_assist_structure", true);
         args.putBoolean("request_assist_screenshot", true);
