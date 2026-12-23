@@ -295,7 +295,7 @@ public final class PowerKeyOverlayHook {
     private static android.os.Bundle assistArgs() {
         android.os.Bundle args = new android.os.Bundle();
         args.putInt("invocation_type", 1);              // power-long-press
-        args.putString("invocation_source", "POWER_LONG_PRESS");
+        args.putLong("invocation_time_ms", SystemClock.uptimeMillis());
         args.putBoolean("request_assist_structure", true);
         args.putBoolean("request_assist_screenshot", true);
         return args;
